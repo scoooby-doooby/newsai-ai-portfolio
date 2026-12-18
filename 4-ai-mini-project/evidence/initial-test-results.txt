@@ -1,0 +1,86 @@
+test_offline_pages (test_app.AppTests.test_offline_pages) ... 2026-12-18 05:02:45.261 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-18 05:02:47.291 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-18 05:02:48.365 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-18 05:02:48.492 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-18 05:02:48.498 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-18 05:02:48.721 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-18 05:02:48.829 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-12-18 05:02:48.833 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+ok
+test_empty_file (test_data_loader.DataTests.test_empty_file) ... ok
+test_empty_snippet (test_data_loader.DataTests.test_empty_snippet) ... ok
+test_invalid_date (test_data_loader.DataTests.test_invalid_date) ... ok
+test_missing_column (test_data_loader.DataTests.test_missing_column) ... ok
+test_no_rows (test_data_loader.DataTests.test_no_rows) ... ok
+test_normalized_duplicate (test_data_loader.DataTests.test_normalized_duplicate) ... ok
+test_privacy_payload (test_data_loader.DataTests.test_privacy_payload) ... ok
+test_sample (test_data_loader.DataTests.test_sample) ... ok
+test_brief_failure (test_llm_outputs.OutputTests.test_brief_failure) ... ok
+test_brief_retry (test_llm_outputs.OutputTests.test_brief_retry) ... ok
+test_category_fallback (test_llm_outputs.OutputTests.test_category_fallback) ... ok
+test_clickbait_unknown (test_llm_outputs.OutputTests.test_clickbait_unknown) ... ok
+test_offline_results (test_llm_outputs.OutputTests.test_offline_results) ... FAIL
+test_regression_software_startup (test_llm_outputs.OutputTests.test_regression_software_startup) ... ok
+test_retry_category (test_llm_outputs.OutputTests.test_retry_category) ... ok
+test_satire_and_filter (test_llm_outputs.OutputTests.test_satire_and_filter) ... FAIL
+test_brief_invented_citation (test_validators.ValidationTests.test_brief_invented_citation) ... ok
+test_brief_missing_citation (test_validators.ValidationTests.test_brief_missing_citation) ... ok
+test_brief_opinion (test_validators.ValidationTests.test_brief_opinion) ... ok
+test_brief_word_limit (test_validators.ValidationTests.test_brief_word_limit) ... ok
+test_duplicate_id (test_validators.ValidationTests.test_duplicate_id) ... ok
+test_invalid_category (test_validators.ValidationTests.test_invalid_category) ... ok
+test_missing_id (test_validators.ValidationTests.test_missing_id) ... ok
+test_string_boolean (test_validators.ValidationTests.test_string_boolean) ... ok
+test_unknown_id (test_validators.ValidationTests.test_unknown_id) ... ok
+test_valid_brief (test_validators.ValidationTests.test_valid_brief) ... ok
+test_valid_category (test_validators.ValidationTests.test_valid_category) ... ok
+test_valid_clickbait (test_validators.ValidationTests.test_valid_clickbait) ... ok
+
+======================================================================
+FAIL: test_offline_results (test_llm_outputs.OutputTests.test_offline_results)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/d4a40306a65c/my-ai-portfolio/4-ai-mini-project/tests/test_llm_outputs.py", line 57, in test_offline_results
+    self.assertEqual(summarize(results)["categories"],7)
+AssertionError: 6 != 7
+
+======================================================================
+FAIL: test_satire_and_filter (test_llm_outputs.OutputTests.test_satire_and_filter)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/d4a40306a65c/my-ai-portfolio/4-ai-mini-project/tests/test_llm_outputs.py", line 67, in test_satire_and_filter
+    self.assertEqual(len(filter_rows(result,["Sports"],"All dates","All sources","cricket","Flagged")),1)
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 29 tests in 4.364s
+
+FAILED (failures=2)
